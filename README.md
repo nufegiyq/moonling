@@ -3,8 +3,8 @@
 A small moon fox for Minecraft servers. On full-moon nights she may appear and lead whoever follows
 her gently to something she buried. She works for Java and Bedrock players on the same server.
 
-> **Made with AI.** The idea, the decisions and the in-game feedback are a person's. The code, the artwork
-> and the drafts of her story were made by an AI, Claude. No image generator was used: her shape, coat
+> **Made with AI.** The idea, the story, decisions and the in-game feedback are a person's. The code and artwork
+> were made by an AI, Claude. No image generator was used: her shape, coat
 > and Moonstone are drawn by the code in this repository, box by box and pixel by pixel. No other
 > artist's work or other mod was knowingly copied. But AI models learn from things real people made,
 > and it's fair to have feelings about that.
