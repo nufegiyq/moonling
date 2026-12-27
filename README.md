@@ -3,11 +3,11 @@
 A small moon fox for Minecraft servers. On full-moon nights she may appear and lead whoever follows
 her gently to something she buried. She works for Java and Bedrock players on the same server.
 
-> **Made with AI.** The idea, the story, decisions and the in-game feedback are a person's. The code and artwork
-> were made by an AI, Claude. No image generator was used: her shape, coat
-> and Moonstone are drawn by the code in this repository, box by box and pixel by pixel. No other
-> artist's work or other mod was knowingly copied. But AI models learn from things real people made,
-> and it's fair to have feelings about that.
+> **Made with AI.** I came up with the idea, wrote most of her story, made the decisions and tested her
+> in game. Claude Code, an AI, wrote the code and drew her. No image generator was used. Her shape, coat
+> and Moonstone are drawn by the code in this repository, box by box and pixel by pixel. I didn't
+> knowingly copy any other artist's work or any other mod. I can't help that AI models were trained on
+> things real people made, and I get why that bothers some people.
 
 **Spoiler warning:** if you play on a server where Lumi lives, the code contains her whole story and
 every treasure.
@@ -42,7 +42,17 @@ to a web address where Java players can download **your** `moonling-java.zip`. I
 from the same build as your plugin; otherwise Java players see a plain baby fox. Type `/moonling` as an
 operator to call her.
 
-## Using it
+## Lookalikes
 
-Free to use, change and share under the [MIT License](LICENSE). Redraw her, rewrite her story, make a
-friend for her. Not affiliated with Mojang, Microsoft, PaperMC or GeyserMC, whose work she runs on.
+If you think she looks like someone's work, please open an issue here. I'll credit the artist and reach
+out to ask their permission.
+
+## Redraws
+
+Want to redraw her? I'd love that. Send it my way and it can go in the game with your name on it.
+
+## License
+
+The code is free to use, change and share under the [MIT License](LICENSE). That covers her artwork and
+story too, so redraw her, rewrite her story, or make a friend for her. Not affiliated with Mojang,
+Microsoft, PaperMC or GeyserMC, whose work she runs on.
