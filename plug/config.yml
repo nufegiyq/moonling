@@ -1,0 +1,8 @@
+# Whether she comes on her own.
+natural-visits: false
+# How likely she is on any one full moon (0 to 1). She never misses two in a row.
+chance: 0.75
+# Where Java players download her look (moonling-java.zip). Empty: they see a plain baby fox.
+# "local" only works for someone playing on the same computer as the server.
+# After changing it, type: moonling pack
+java-pack-url: ""

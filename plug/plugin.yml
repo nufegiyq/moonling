@@ -1,0 +1,14 @@
+name: Moonling
+version: 1.0.0
+main: MoonlingPlugin
+api-version: '26.3'
+depend: [Geyser-Spigot]
+description: A tiny moon fox who leads you to treasure
+commands:
+  moonling:
+    description: Bring the Moonling, or remove her
+    usage: /moonling [short | visit | lap | glow 0-15 | natural on/off | pages [reset] | treasures | moonstone | pack | remove]
+    permission: moonling.admin
+permissions:
+  moonling.admin:
+    default: op
