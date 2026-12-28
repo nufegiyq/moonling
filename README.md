@@ -3,6 +3,8 @@
 A small moon fox for Minecraft servers. On full-moon nights she may appear and lead whoever follows
 her gently to something she buried. She works for Java and Bedrock players on the same server.
 
+<img src="lumi-card.png" width="360" alt="Lumi's card: a small pale-blue fox walking through grass at night, trailing white sparkles">
+
 **Spoiler warning:** if you play on a server where Lumi lives, the code contains her whole story and
 every treasure.
 
