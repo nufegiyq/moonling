@@ -47,7 +47,7 @@ Want to redraw her? I'd love that. Send it my way and it can go in the game with
 
 ## Credits
 
-Designed and playtested by nufegiyq, who also wrote most of her story. Built with Claude Code.
+Designed and playtested by nufegiyq. Built with Claude Code.
 
 ## License
 
