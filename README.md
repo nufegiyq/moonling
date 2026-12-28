@@ -3,12 +3,6 @@
 A small moon fox for Minecraft servers. On full-moon nights she may appear and lead whoever follows
 her gently to something she buried. She works for Java and Bedrock players on the same server.
 
-> **Made with AI.** I came up with the idea, wrote most of her story, made the decisions and tested her
-> in game. Claude Code, an AI, wrote the code and drew her. No image generator was used. Her shape, coat
-> and Moonstone are drawn by the code in this repository, box by box and pixel by pixel. I didn't
-> knowingly copy any other artist's work or any other mod. I can't help that AI models were trained on
-> things real people made, and I get why that bothers some people.
-
 **Spoiler warning:** if you play on a server where Lumi lives, the code contains her whole story and
 every treasure.
 
@@ -50,6 +44,10 @@ out to ask their permission.
 ## Redraws
 
 Want to redraw her? I'd love that. Send it my way and it can go in the game with your name on it.
+
+## Credits
+
+Designed and playtested by nufegiyq, who also wrote most of her story. Built with Claude Code.
 
 ## License
 
